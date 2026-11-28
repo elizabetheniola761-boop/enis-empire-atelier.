@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ENI'S EMPIRE | Haute Couture & Ready-to-Wear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --obsidian: #070707;
+      --velvet: #11100e;
+      --champagne: #c5a059;
+      --champagne-soft: #e2c992;
+      --ivory: #f7f3eb;
+      --ash: #9a9388;
+      --line: rgba(197, 160, 89, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--obsidian);
+      color: var(--ivory);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      letter-spacing: 0.3px;
+      overflow-x: hidden;
+    }
+
+    /* Top Couture Announcement Ribbon */
+    .ribbon {
+      background: var(--velvet);
+      border-bottom: 1px solid var(--line);
+      text-align: center;
+      padding: 0.55rem 1rem;
+      font-size: 0.65rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--champagne-soft);
+    }
+
+    /* Architectural Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.3rem 1.5rem;
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      background: rgba(7, 7, 7, 0.94);
+      backdrop-filter: blur(8px);
+      z-index: 20;
+    }
+
+    .brand {
+      font-family: 'Cinzel', serif;
+      font-size: 1.25rem;
+      letter-spacing: 5px;
+      color: var(--champagne);
+      font-weight: 600;
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .bag-btn {
+      background: transparent;
+      border: 1px solid var(--champagne);
+      color: var(--champagne);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 0.45rem 0.9rem;
+      cursor: pointer;
+    }
+
+    /* Editorial Hero */
+    .hero {
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 4rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        grid-template-columns: 1.15fr 0.85fr;
+        padding: 4.5rem 2rem;
+      }
+    }
+
+    .hero-kicker {
+      font-size: 0.7rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--champagne);
+      margin-bottom: 1.2rem;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 400;
+      font-size: 2.65rem;
+      line-height: 1.12;
+      color: var(--ivory);
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-slogan {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--champagne-soft);
+      border-left: 2px solid var(--champagne);
+      padding-left: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--champagne);
+      color: var(--obsidian);
+      text-decoration: none;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      padding: 1rem 1.8rem;
+      border: 1px solid var(--champagne);
+      cursor: pointer;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--ivory);
+      text-decoration: none;
+      font-size: 0.72rem;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      padding: 1rem 1.8rem;
+      border: 1px solid var(--line);
+      cursor: pointer;
+    }
+
+    /* Editorial Portrait Frame (Ready for your Mannequin/Studio Photo) */
+    .atelier-frame {
+      border: 1px solid var(--champagne);
+      padding: 0.75rem;
+      background: var(--velvet);
+      position: relative;
+    }
+
+    .atelier-inner {
+      aspect-ratio: 3 / 4;
+      border: 1px solid var(--line);
+      background: linear-gradient(160deg, #191612 0%, #090909 60%, #1c1710 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.8rem;
+      text-align: center;
+    }
+
+    .seal {
+      width: 68px;
+      height: 68px;
+      border: 1px solid var(--champagne);
+      border-radius: 50%;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cinzel', serif;
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      color: var(--champagne);
+    }
+
+    .frame-caption {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      letter-spacing: 1px;
+      color: var(--ivory);
+    }
+
+    .frame-sub {
+      font-size: 0.65rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--ash);
+    }
+
+    /* Collection Filter Bar */
+    .catalog {
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 4rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .section-head h2 {
+      font-family: 'Cinzel', serif;
+      font-weight: 400;
+      font-size: 1.45rem;
+      letter-spacing: 4px;
+      color: var(--champagne);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-head p {
+      font-size: 0.8rem;
+      color: var(--ash);
+    }
+
+    .tabs {
+      display: flex;
+      gap: 1.2rem;
+      overflow-x: auto;
+      padding-bottom: 0.8rem;
+      margin-bottom: 2.2rem;
+      border-bottom: 1px solid var(--line);
+      justify-content: flex-start;
+    }
+
+    @media (min-width: 768px) {
+      .tabs {
+        justify-content: center;
+      }
+    }
+
+    .tab {
+      background: none;
+      border: none;
+      color: var(--ash);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      white-space: nowrap;
+      padding-bottom: 0.4rem;
+      cursor: pointer;
+    }
+
+    .tab.active {
+      color: var(--champagne);
+      border-bottom: 1px solid var(--champagne);
+    }
+
+    /* Lookbook Product Grid */
+    .lookbook-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+    }
+
+    .piece {
+      border: 1px solid var(--line);
+      background: var(--velvet);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .piece-visual {
+      aspect-ratio: 3 / 4;
+      background: linear-gradient(180deg, #161411 0%, #0b0b0b 100%);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.2rem;
+    }
+
+    .piece-badge {
+      align-self: flex-start;
+      font-size: 0.62rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--champagne);
+      border: 1px solid var(--line);
+      padding: 0.3rem 0.6rem;
+    }
+
+    .piece-monogram {
+      text-align: center;
+      font-family: 'Cinzel', serif;
+      font-size: 2.2rem;
+      color: rgba(197, 160, 89, 0.18);
+      letter-spacing: 6px;
+      margin: auto 0;
+    }
+
+    .piece-info {
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .piece-cat {
+      font-size: 0.65rem;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--champagne);
+    }
+
+    .piece-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--ivory);
+    }
+
+    .piece-desc {
+      font-size: 0.8rem;
+      color: var(--ash);
+      line-height: 1.5;
+    }
+
+    .piece-footer {
+      margin-top: 0.8rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .piece-price {
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+      color: var(--champagne-soft);
+      font-weight: 500;
+    }
+
+    .order-link {
+      background: transparent;
+      border: 1px solid var(--champagne);
+      color: var(--champagne);
+      font-size: 0.65rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 0.55rem 0.9rem;
+      cursor: pointer;
+    }
+
+    /* Bespoke Measurement Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.85);
+      z-index: 50;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--velvet);
+      border: 1px solid var(--champagne);
+      width: 100%;
+      max-width: 440px;
+      padding: 1.8rem;
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 0.8rem;
+    }
+
+    .modal-head h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      letter-spacing: 2px;
+      color: var(--champagne);
+    }
+
+    .close-btn {
+      background: none;
+      border: none;
+      color: var(--ivory);
+      font-size: 1.3rem;
+      cursor: pointer;
+    }
+
+    .field-group {
+      margin-bottom: 1rem;
+    }
+
+    .field-group label {
+      display: block;
+      font-size: 0.68rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--champagne-soft);
+      margin-bottom: 0.4rem;
+    }
+
+    .field-group select,
+    .field-group input {
+      width: 100%;
+      background: var(--obsidian);
+      border: 1px solid var(--line);
+      color: var(--ivory);
+      padding: 0.7rem;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.85rem;
+    }
+
+    .measure-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.8rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 3rem 1.5rem;
+      text-align: center;
+      background: var(--velvet);
+    }
+
+    footer .brand {
+      display: block;
+      margin-bottom: 0.6rem;
+    }
+
+    footer p {
+      font-size: 0.78rem;
+      color: var(--ash);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ribbon">Bespoke Atelier • Ready-to-Wear • Fashion Academy</div>
+
+  <header>
+    <div class="brand">ENI'S EMPIRE</div>
+    <div class="header-actions">
+      <button class="bag-btn" onclick="openModal('Custom Atelier Piece')">Bespoke Order</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <div class="hero-kicker">House of Luxury Womenswear</div>
+      <h1>Where Regal Silhouette Meets Artisanal Tailoring</h1>
+      <p class="hero-slogan">"All you need to do is pick a style and we will make it happen"</p>
+      <div class="hero-btns">
+        <a href="#catalog" class="btn-primary">View Lookbook</a>
+        <button class="btn-ghost" onclick="openModal('Made-to-Order Consultation')">Submit Measurements</button>
+      </div>
+    </div>
+
+    <div class="atelier-frame">
+      <div class="atelier-inner">
+        <div class="seal">EE</div>
+        <div>
+          <p class="frame-caption">The Debut Edit</p>
+          <p class="frame-sub" style="margin-top: 0.5rem;">Crafted in Nigeria • Shipped Worldwide</p>
+        </div>
+        <div class="frame-sub">Studio Lookbook Slot</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog" class="catalog">
+    <div class="section-head">
+      <h2>The Collections</h2>
+      <p>Select Ready-to-Wear sizes or commission any piece Made-to-Order</p>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" onclick="filterPieces('all', this)">All Pieces</button>
+      <button class="tab" onclick="filterPieces('Luxury Collection', this)">Luxury Collection</button>
+      <button class="tab" onclick="filterPieces('Abayas', this)">Abayas</button>
+      <button class="tab" onclick="filterPieces('Corporate Wear', this)">Corporate Wear</button>
+      <button class="tab" onclick="filterPieces('Dresses', this)">Dresses</button>
+    </div>
+
+    <div class="lookbook-grid" id="pieceGrid">
+      <article class="piece" data-category="Luxury Collection">
+        <div class="piece-visual">
+          <span class="piece-badge">Signature Edit</span>
+          <div class="piece-monogram">EE</div>
+          <span class="frame-sub">3:4 Lookbook Frame</span>
+        </div>
+        <div class="piece-info">
+          <span class="piece-cat">Luxury Collection</span>
+          <h3 class="piece-title">The Zaria Draped Silk Gown</h3>
+          <p class="piece-desc">Fluid evening silhouette hand-finished with champagne-gold couture piping.</p>
+          <div class="piece-footer">
+            <span class="piece-price">₦85,000</span>
+            <button class="order-link" onclick="openModal('The Zaria Draped Silk Gown')">Order Piece</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="piece" data-category="Abayas">
+        <div class="piece-visual">
+          <span class="piece-badge">Bestseller</span>
+          <div class="piece-monogram">EE</div>
+          <span class="frame-sub">3:4 Lookbook Frame</span>
+        </div>
+        <div class="piece-info">
+          <span class="piece-cat">Abayas</span>
+          <h3 class="piece-title">The Aurelia Velvet-Trim Abaya</h3>
+          <p class="piece-desc">Regal wide-sleeve abaya engineered for effortless movement and quiet opulence.</p>
+          <div class="piece-footer">
+            <span class="piece-price">₦65,000</span>
+            <button class="order-link" onclick="openModal('The Aurelia Velvet-Trim Abaya')">Order Piece</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="piece" data-category="Corporate Wear">
+        <div class="piece-visual">
+          <span class="piece-badge">Tailored</span>
+          <div class="piece-monogram">EE</div>
+          <span class="frame-sub">3:4 Lookbook Frame</span>
+        </div>
+        <div class="piece-info">
+          <span class="piece-cat">Corporate Wear</span>
+          <h3 class="piece-title">The Sovereign Sculpted Suit</h3>
+          <p class="piece-desc">Sharp architectural shoulders paired with a cinched waist for commanding presence.</p>
+          <div class="piece-footer">
+            <span class="piece-price">₦58,000</span>
+            <button class="order-link" onclick="openModal('The Sovereign Sculpted Suit')">Order Piece</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Made-to-Order & Ready-to-Wear Modal -->
+  <div class="modal-backdrop" id="orderModal">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="modalTitle">Order Piece</h3>
+        <button class="close-btn" onclick="closeModal()">&times;</button>
+      </div>
+      <div class="field-group">
+        <label>Order Type</label>
+        <select id="orderType" onchange="toggleMeasurements()">
+          <option value="mto">Made-to-Order (Custom Measurements)</option>
+          <option value="rtw">Ready-to-Wear (Standard Size)</option>
+        </select>
+      </div>
+
+      <div id="rtwFields" class="field-group" style="display:none;">
+        <label>Select Standard Size</label>
+        <select>
+          <option>UK 8 / Small</option>
+          <option>UK 10 / Medium</option>
+          <option>UK 12 / Large</option>
+          <option>UK 14 / XL</option>
+        </select>
+      </div>
+
+      <div id="mtoFields">
+        <div class="field-group">
+          <label>Unit</label>
+          <select>
+            <option>Inches (in)</option>
+            <option>Centimeters (cm)</option>
+          </select>
+        </div>
+        <div class="measure-grid">
+          <div class="field-group"><label>Bust</label><input type="number" placeholder="e.g. 36" /></div>
+          <div class="field-group"><label>Waist</label><input type="number" placeholder="e.g. 29" /></div>
+          <div class="field-group"><label>Hips</label><input type="number" placeholder="e.g. 40" /></div>
+          <div class="field-group"><label>Full Length</label><input type="number" placeholder="e.g. 58" /></div>
+        </div>
+      </div>
+
+      <button class="btn-primary" style="width:100%; margin-top:0.5rem;" onclick="closeModal()">Save Selection</button>
+    </div>
+  </div>
+
+  <footer>
+    <span class="brand">ENI'S EMPIRE</span>
+    <p>"All you need to do is pick a style and we will make it happen"</p>
+  </footer>
+
+  <script>
+    function filterPieces(category, btn) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.piece').forEach(card => {
+        card.style.display = (category === 'all' || card.dataset.category === category) ? 'flex' : 'none';
+      });
+    }
+
+    function openModal(pieceName) {
+      document.getElementById('modalTitle').textContent = pieceName;
+      document.getElementById('orderModal').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('orderModal').classList.remove('open');
+    }
+
+    function toggleMeasurements() {
+      const type = document.getElementById('orderType').value;
+      document.getElementById('mtoFields').style.display = type === 'mto' ? 'block' : 'none';
+      document.getElementById('rtwFields').style.display = type === 'rtw' ? 'block' : 'none';
+    }
+  </script>
+</body>
+  </html>
+  
